@@ -15,7 +15,7 @@ GCS_BUCKET = _env("GCS_BUCKET")
 DB_BACKEND = _env("DB_BACKEND", "firestore")
 
 # Gemini models (keep names out of code)
-LIVE_MODEL = _env("LIVE_MODEL", "gemini-live-2.5-flash-native-audio")
+LIVE_MODEL = _env("LIVE_MODEL", "gemini-3.8-live")
 TEXT_MODEL = _env("TEXT_MODEL", "gemini-2.5-flash")
 VISION_MODEL = _env("VISION_MODEL", "gemini-2.5-flash")
 # Web search for known fixes (C14): a sub-agent with ADK's google_search (Gemini 2.x or later), default TEXT_MODEL
